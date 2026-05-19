@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Metro Sahaya</string>
+    <string name="route">Route</string>
+    <string name="exits">Exits</string>
+    <string name="select_source">Select Source</string>
+    <string name="select_destination">Select Destination</string>
+    <string name="suggested_route">Suggested Route:</string>
+    <string name="start_visual_guide">Start Visual Guide</string>
+    <string name="interchange">Interchange</string>
+</resources>

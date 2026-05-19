@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ಮೆಟ್ರೋ ಸಹಾಯ</string>
+    <string name="route">ಮಾರ್ಗ</string>
+    <string name="exits">ಎಕ್ಸಿಟ್ಗಳು</string>
+    <string name="select_source">ಪ್ರಾರಂಭದ ನಿಲ್ದಾಣವನ್ನು ಆರಿಸಿ</string>
+    <string name="select_destination">ತಲುಪಬೇಕಾದ ನಿಲ್ದಾಣವನ್ನು ಆರಿಸಿ</string>
+    <string name="suggested_route">ಸೂಚಿಸಲಾದ ಮಾರ್ಗ:</string>
+    <string name="start_visual_guide">ದೃಶ್ಯ ಮಾರ್ಗದರ್ಶಿಯನ್ನು ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="interchange">ಬದಲಾವಣೆ</string>
+</resources>
